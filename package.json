@@ -1,0 +1,39 @@
+{
+  "name": "ecommerce-marketplace",
+  "version": "1.0.0",
+  "description": "Scalable e-commerce marketplace platform with multiple sellers",
+  "main": "SYS/Mainsystem software.js",
+  "scripts": {
+    "start": "node SYS/Mainsystem\\ software.js",
+    "dev": "nodemon SYS/Mainsystem\\ software.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "ecommerce",
+    "marketplace",
+    "nodejs",
+    "express"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.0.3",
+    "stripe": "^12.0.0",
+    "paypal-rest-sdk": "^1.7.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.0.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "express-validator": "^7.0.0",
+    "i18next": "^22.4.9",
+    "i18next-fs-backend": "^2.1.1",
+    "cloudinary": "^1.35.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "jest": "^29.5.0"
+  }
+}
